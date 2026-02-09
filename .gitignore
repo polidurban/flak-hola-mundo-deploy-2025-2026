@@ -1,0 +1,14 @@
+# libreria.NO hay que subir nunca el venv y el .env a github
+venv/ 
+.env 
+
+__pycache__/
+*.py[cod]
+
+
+#se utiliza para hacer test.
+.pytest_cache/
+
+#estos archivos no se pueden subir a github.
+# Aquí( en .gitignore) le indicas que es lo que hay que ignorar(venv, .env, _pycache, todo lo que acabe en .py)
+#Lo primero que hay que hacer es es gitignore fuera de todas las carpetas --> examen!!!
